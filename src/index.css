@@ -1,0 +1,23 @@
+@import '/fonts/fonts.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+}
+@keyframes stripemove {
+            0% { background-position: 16px 0; }
+            100% { background-position: 0 0; }
+          }
+          .animated-stripes {
+            background-image: linear-gradient(45deg, rgba(255, 255, 255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.15) 50%, rgba(255, 255, 255, 0.15) 75%, transparent 75%, transparent);
+            background-size: 16px 16px;
+            animation: stripemove 1s linear infinite;
+          }
+
